@@ -1,0 +1,1480 @@
+1
+00:00:00,160 --> 00:00:04,960
+Heart disease. Heart disease kills 9
+
+2
+00:00:02,560 --> 00:00:06,960
+million people every year, more than any
+
+3
+00:00:04,960 --> 00:00:08,800
+other cause, and most of it is
+
+4
+00:00:06,960 --> 00:00:10,719
+preventable. Your heart pumps blood
+
+5
+00:00:08,800 --> 00:00:13,519
+through arteries. Over time, those
+
+6
+00:00:10,719 --> 00:00:15,519
+arteries clog with plaque, a buildup of
+
+7
+00:00:13,519 --> 00:00:17,920
+fat and cholesterol. Blood flow
+
+8
+00:00:15,519 --> 00:00:20,160
+decreases. The heart works harder.
+
+9
+00:00:17,920 --> 00:00:21,760
+Eventually, a clot forms or an artery
+
+10
+00:00:20,160 --> 00:00:23,920
+blocks completely. That's a heart
+
+11
+00:00:21,760 --> 00:00:26,240
+attack. The risk factors are wellnown.
+
+12
+00:00:23,920 --> 00:00:29,679
+High blood pressure, high cholesterol,
+
+13
+00:00:26,240 --> 00:00:31,679
+smoking, obesity, diabetes, lack of
+
+14
+00:00:29,679 --> 00:00:33,600
+exercise. Most people dying from heart
+
+15
+00:00:31,679 --> 00:00:36,000
+disease had warning signs for years
+
+16
+00:00:33,600 --> 00:00:38,480
+before the fatal event. Prevention isn't
+
+17
+00:00:36,000 --> 00:00:40,640
+complicated. Exercise 30 minutes most
+
+18
+00:00:38,480 --> 00:00:43,040
+days. Eat more vegetables, less
+
+19
+00:00:40,640 --> 00:00:44,800
+processed food. Don't smoke. Get your
+
+20
+00:00:43,040 --> 00:00:46,800
+blood pressure and cholesterol checked
+
+21
+00:00:44,800 --> 00:00:48,800
+regularly. These aren't secrets, they're
+
+22
+00:00:46,800 --> 00:00:50,879
+just hard to do consistently. The
+
+23
+00:00:48,800 --> 00:00:52,879
+tragedy is how predictable it is.
+
+24
+00:00:50,879 --> 00:00:54,960
+Doctors can see it coming decades in
+
+25
+00:00:52,879 --> 00:00:57,600
+advance, but people don't feel it until
+
+26
+00:00:54,960 --> 00:01:00,559
+something ruptures or blocks. Stroke.
+
+27
+00:00:57,600 --> 00:01:02,399
+Strokes kill 6 million people annually.
+
+28
+00:01:00,559 --> 00:01:04,479
+Millions more survive with permanent
+
+29
+00:01:02,399 --> 00:01:06,560
+brain damage. A stroke happens when
+
+30
+00:01:04,479 --> 00:01:08,640
+blood flow to part of the brain stops.
+
+31
+00:01:06,560 --> 00:01:10,799
+Either a clot blocks an artery or a
+
+32
+00:01:08,640 --> 00:01:12,960
+blood vessel bursts. Brain cells start
+
+33
+00:01:10,799 --> 00:01:15,520
+dying within minutes. The longer without
+
+34
+00:01:12,960 --> 00:01:18,400
+treatment, the more brain tissue lost.
+
+35
+00:01:15,520 --> 00:01:20,960
+Time is everything. Recognize the signs.
+
+36
+00:01:18,400 --> 00:01:23,600
+face drooping on one side, arm weakness,
+
+37
+00:01:20,960 --> 00:01:25,520
+slurred speech. If you see these, call
+
+38
+00:01:23,600 --> 00:01:27,200
+emergency services immediately.
+
+39
+00:01:25,520 --> 00:01:29,360
+Treatments exist that can dissolve
+
+40
+00:01:27,200 --> 00:01:31,920
+clots, but only within a narrow time
+
+41
+00:01:29,360 --> 00:01:34,079
+window. Every minute of delay costs
+
+42
+00:01:31,920 --> 00:01:36,159
+neurons. Prevention overlaps with heart
+
+43
+00:01:34,079 --> 00:01:38,400
+disease. Control your blood pressure.
+
+44
+00:01:36,159 --> 00:01:41,200
+It's the single biggest risk factor.
+
+45
+00:01:38,400 --> 00:01:43,360
+Stop smoking. Exercise regularly. Manage
+
+46
+00:01:41,200 --> 00:01:45,680
+diabetes if you have it. The scary part
+
+47
+00:01:43,360 --> 00:01:48,079
+is the randomness of outcome. Two people
+
+48
+00:01:45,680 --> 00:01:50,640
+can have identical strokes. One recovers
+
+49
+00:01:48,079 --> 00:01:52,960
+fully, one loses the ability to speak
+
+50
+00:01:50,640 --> 00:01:54,479
+forever. Now, speaking of tools that can
+
+51
+00:01:52,960 --> 00:01:56,159
+actually help you stay informed about
+
+52
+00:01:54,479 --> 00:01:59,600
+your health, let me tell you about
+
+53
+00:01:56,159 --> 00:02:02,000
+something I've been using. Chat llm by
+
+54
+00:01:59,600 --> 00:02:05,000
+Abacus AAI. You go to
+
+55
+00:02:02,000 --> 00:02:05,000
+chatllm.abacus.ai/yj
+
+56
+00:02:08,319 --> 00:02:16,319
+and you get every major AI model in one
+
+57
+00:02:11,200 --> 00:02:21,840
+place. Chat GPT 5.4, 4, Gemini 3.1 Pro,
+
+58
+00:02:16,319 --> 00:02:25,360
+Claude Opus 4.6, Grock 4.1, Deep Seek,
+
+59
+00:02:21,840 --> 00:02:27,599
+all of them. Their route LLM feature
+
+60
+00:02:25,360 --> 00:02:29,360
+automatically picks the best model for
+
+61
+00:02:27,599 --> 00:02:31,440
+whatever you're asking. So, if you want
+
+62
+00:02:29,360 --> 00:02:34,000
+to research symptoms, understand a
+
+63
+00:02:31,440 --> 00:02:36,160
+diagnosis, or just learn more about any
+
+64
+00:02:34,000 --> 00:02:38,879
+of these conditions, you're getting the
+
+65
+00:02:36,160 --> 00:02:41,599
+smartest AI for that specific question
+
+66
+00:02:38,879 --> 00:02:44,879
+without choosing manually. It also does
+
+67
+00:02:41,599 --> 00:02:47,440
+AI image generation, video generation,
+
+68
+00:02:44,879 --> 00:02:49,760
+presentation building, and they have a
+
+69
+00:02:47,440 --> 00:02:52,480
+deep agent that can build entire apps
+
+70
+00:02:49,760 --> 00:02:55,120
+and websites for you. All of this for
+
+71
+00:02:52,480 --> 00:02:58,239
+$10 a month. That's cheaper than
+
+72
+00:02:55,120 --> 00:03:01,800
+subscribing to any single AI separately.
+
+73
+00:02:58,239 --> 00:03:01,800
+Visit chatlm.abacus.ai
+
+74
+00:03:02,800 --> 00:03:07,519
+or click the link in the description and
+
+75
+00:03:04,800 --> 00:03:09,680
+pinned comment. COPD,
+
+76
+00:03:07,519 --> 00:03:12,560
+chronic obstructive pulmonary disease,
+
+77
+00:03:09,680 --> 00:03:14,720
+kills 3.2 million people yearly. It's a
+
+78
+00:03:12,560 --> 00:03:18,159
+slow suffocation that takes decades to
+
+79
+00:03:14,720 --> 00:03:20,640
+develop. COPD destroys air sacks and
+
+80
+00:03:18,159 --> 00:03:22,800
+inflames airways. Both make breathing
+
+81
+00:03:20,640 --> 00:03:24,959
+progressively harder. What starts as
+
+82
+00:03:22,800 --> 00:03:27,200
+occasional shortness of breath becomes
+
+83
+00:03:24,959 --> 00:03:29,920
+inability to walk across a room. The
+
+84
+00:03:27,200 --> 00:03:33,840
+cause in most cases is simple. Smoking.
+
+85
+00:03:29,920 --> 00:03:35,680
+Around 80 to 90% of COPD cases trace
+
+86
+00:03:33,840 --> 00:03:37,840
+directly to cigarette smoke. The
+
+87
+00:03:35,680 --> 00:03:40,239
+remaining cases come from air pollution
+
+88
+00:03:37,840 --> 00:03:42,720
+or occupational dust exposure. If you
+
+89
+00:03:40,239 --> 00:03:44,560
+smoke, COPD is probably already starting
+
+90
+00:03:42,720 --> 00:03:47,200
+in your lungs. Lower respiratory
+
+91
+00:03:44,560 --> 00:03:50,000
+infections. Lower respiratory infections
+
+92
+00:03:47,200 --> 00:03:52,000
+kill 2.6 million people every year.
+
+93
+00:03:50,000 --> 00:03:54,480
+Pneumonia is the main culprit. These
+
+94
+00:03:52,000 --> 00:03:56,799
+infections attack the lungs. Bacteria,
+
+95
+00:03:54,480 --> 00:03:58,799
+viruses, or fungi invade causing
+
+96
+00:03:56,799 --> 00:04:01,120
+inflammation that fills air sacks with
+
+97
+00:03:58,799 --> 00:04:03,439
+fluid. Breathing becomes difficult. In
+
+98
+00:04:01,120 --> 00:04:05,840
+severe cases, oxygen can't reach the
+
+99
+00:04:03,439 --> 00:04:08,319
+bloodstream. The body slowly suffocates.
+
+100
+00:04:05,840 --> 00:04:10,480
+Children under five and adults over 65
+
+101
+00:04:08,319 --> 00:04:12,480
+face the highest risk. Weakened immune
+
+102
+00:04:10,480 --> 00:04:14,640
+systems can't fight off infections that
+
+103
+00:04:12,480 --> 00:04:17,359
+healthy adults clear easily. Pneumonia
+
+104
+00:04:14,640 --> 00:04:19,359
+vaccines exist and work. Influenza
+
+105
+00:04:17,359 --> 00:04:21,600
+vaccines reduce complications.
+
+106
+00:04:19,359 --> 00:04:23,840
+Handwashing prevents transmission. In
+
+107
+00:04:21,600 --> 00:04:25,759
+wealthy countries with good health care,
+
+108
+00:04:23,840 --> 00:04:27,600
+most respiratory infections are
+
+109
+00:04:25,759 --> 00:04:30,000
+treatable. But in regions without
+
+110
+00:04:27,600 --> 00:04:32,720
+hospitals or medicine, these infections
+
+111
+00:04:30,000 --> 00:04:35,199
+remain devastating. Lung cancer. Lung
+
+112
+00:04:32,720 --> 00:04:37,040
+cancer kills 1.8 million people
+
+113
+00:04:35,199 --> 00:04:39,520
+annually. It's the deadliest cancer
+
+114
+00:04:37,040 --> 00:04:42,240
+worldwide. Cancer begins when cells
+
+115
+00:04:39,520 --> 00:04:44,880
+mutate and multiply uncontrollably. In
+
+116
+00:04:42,240 --> 00:04:46,800
+lung cancer, tumors destroy lung tissue
+
+117
+00:04:44,880 --> 00:04:48,880
+and spread throughout the body. By the
+
+118
+00:04:46,800 --> 00:04:51,680
+time symptoms appear, the cancer has
+
+119
+00:04:48,880 --> 00:04:54,080
+often metastasized. Late detection means
+
+120
+00:04:51,680 --> 00:04:57,280
+low survival rates. Smoking causes
+
+121
+00:04:54,080 --> 00:04:59,680
+roughly 85% of lung cancer cases.
+
+122
+00:04:57,280 --> 00:05:02,639
+Cigarettes contain dozens of carcinogens
+
+123
+00:04:59,680 --> 00:05:05,040
+that directly damage lung cell DNA. More
+
+124
+00:05:02,639 --> 00:05:07,120
+cigarettes, more years smoking, higher
+
+125
+00:05:05,040 --> 00:05:09,440
+cancer risk. The lungs can heal
+
+126
+00:05:07,120 --> 00:05:11,520
+remarkably well if given the chance.
+
+127
+00:05:09,440 --> 00:05:14,240
+Alzheimer's and dementia. Dementia
+
+128
+00:05:11,520 --> 00:05:16,080
+claims 1.6 million lives yearly.
+
+129
+00:05:14,240 --> 00:05:18,400
+Alzheimer's disease accounts for most of
+
+130
+00:05:16,080 --> 00:05:20,080
+them. Dementia isn't normal aging. It's
+
+131
+00:05:18,400 --> 00:05:22,160
+the destruction of brain cells
+
+132
+00:05:20,080 --> 00:05:24,320
+controlling memory, thinking, and
+
+133
+00:05:22,160 --> 00:05:26,960
+behavior. People forget their children's
+
+134
+00:05:24,320 --> 00:05:28,800
+names. They get lost in their own homes.
+
+135
+00:05:26,960 --> 00:05:30,720
+Personality changes. The person
+
+136
+00:05:28,800 --> 00:05:32,240
+disappears while the body remain. We
+
+137
+00:05:30,720 --> 00:05:34,320
+don't fully understand what causes
+
+138
+00:05:32,240 --> 00:05:36,240
+Alzheimer's. Prevention is less certain
+
+139
+00:05:34,320 --> 00:05:38,320
+than with other diseases, but patterns
+
+140
+00:05:36,240 --> 00:05:41,039
+emerge. What's good for the heart
+
+141
+00:05:38,320 --> 00:05:43,759
+appears good for the brain. Exercise,
+
+142
+00:05:41,039 --> 00:05:46,160
+healthy diet, social engagement, mental
+
+143
+00:05:43,759 --> 00:05:48,080
+stimulation. Unlike sudden death,
+
+144
+00:05:46,160 --> 00:05:52,160
+families watch loved ones vanish
+
+145
+00:05:48,080 --> 00:05:54,400
+gradually. Diabetes. Diabetes kills 1.5
+
+146
+00:05:52,160 --> 00:05:56,720
+million people directly each year.
+
+147
+00:05:54,400 --> 00:05:59,120
+Millions more die from complications it
+
+148
+00:05:56,720 --> 00:06:01,520
+causes. Diabetes disrupts how your body
+
+149
+00:05:59,120 --> 00:06:03,360
+processes sugar. Blood sugar rises to
+
+150
+00:06:01,520 --> 00:06:06,240
+dangerous levels, damaging blood
+
+151
+00:06:03,360 --> 00:06:09,440
+vessels, nerves, kidneys, eyes, and
+
+152
+00:06:06,240 --> 00:06:12,000
+heart over time. Type 2 diabetes, most
+
+153
+00:06:09,440 --> 00:06:14,560
+common form, is largely preventable.
+
+154
+00:06:12,000 --> 00:06:16,800
+It's driven by obesity, poor diet, and
+
+155
+00:06:14,560 --> 00:06:18,960
+lack of exercise. The body wasn't
+
+156
+00:06:16,800 --> 00:06:20,880
+designed for constant sugar intake and
+
+157
+00:06:18,960 --> 00:06:22,720
+sedentary living. When you flood the
+
+158
+00:06:20,880 --> 00:06:25,440
+system with more glucose than it can
+
+159
+00:06:22,720 --> 00:06:28,160
+handle for decades, the system breaks.
+
+160
+00:06:25,440 --> 00:06:30,960
+Prevention and early management work.
+
+161
+00:06:28,160 --> 00:06:33,600
+Lose excess weight. Exercise regularly.
+
+162
+00:06:30,960 --> 00:06:35,680
+Eat fewer processed carbohydrates. These
+
+163
+00:06:33,600 --> 00:06:38,479
+changes can prevent type 2 diabetes
+
+164
+00:06:35,680 --> 00:06:40,720
+entirely or reverse it in early stages.
+
+165
+00:06:38,479 --> 00:06:43,759
+The complications are what kill. Heart
+
+166
+00:06:40,720 --> 00:06:46,080
+disease accelerates. Kidneys fail. Limbs
+
+167
+00:06:43,759 --> 00:06:48,240
+require amputation. Diabetes doesn't
+
+168
+00:06:46,080 --> 00:06:50,319
+always kill directly. It weakens the
+
+169
+00:06:48,240 --> 00:06:53,440
+body until something else finishes the
+
+170
+00:06:50,319 --> 00:06:55,919
+job. Diarrheal diseases. Diarrheal
+
+171
+00:06:53,440 --> 00:06:58,639
+diseases kill 1.5 million people
+
+172
+00:06:55,919 --> 00:07:01,360
+annually. Almost all in places without
+
+173
+00:06:58,639 --> 00:07:04,240
+clean water. Contaminated water and food
+
+174
+00:07:01,360 --> 00:07:06,240
+carry pathogens causing severe diarrhea.
+
+175
+00:07:04,240 --> 00:07:09,199
+The body loses fluids faster than they
+
+176
+00:07:06,240 --> 00:07:11,039
+can be replaced. Dehydration follows.
+
+177
+00:07:09,199 --> 00:07:14,000
+For children and the malnourished,
+
+178
+00:07:11,039 --> 00:07:15,919
+dehydration can turn fatal within hours.
+
+179
+00:07:14,000 --> 00:07:18,160
+In developed countries, diarrheal
+
+180
+00:07:15,919 --> 00:07:20,479
+disease rarely kills. Clean water
+
+181
+00:07:18,160 --> 00:07:22,400
+treatment and sanitation make deaths
+
+182
+00:07:20,479 --> 00:07:23,919
+exceptional. These aren't advanced
+
+183
+00:07:22,400 --> 00:07:26,400
+technologies. They're basic
+
+184
+00:07:23,919 --> 00:07:29,120
+infrastructure much of the world lacks.
+
+185
+00:07:26,400 --> 00:07:31,280
+Prevention is about systems. Clean water
+
+186
+00:07:29,120 --> 00:07:33,680
+supplies, proper sewage treatment,
+
+187
+00:07:31,280 --> 00:07:36,160
+vaccination against roto virus. When
+
+188
+00:07:33,680 --> 00:07:38,160
+these systems exist, diarrheal disease
+
+189
+00:07:36,160 --> 00:07:40,720
+becomes a minor inconvenience instead of
+
+190
+00:07:38,160 --> 00:07:43,120
+a killer. The tragedy is how solvable
+
+191
+00:07:40,720 --> 00:07:45,199
+this is. We know exactly how to prevent
+
+192
+00:07:43,120 --> 00:07:48,479
+these deaths. The interventions are
+
+193
+00:07:45,199 --> 00:07:50,400
+cheap and proven. Yet 1.5 million people
+
+194
+00:07:48,479 --> 00:07:52,240
+still die because they were born
+
+195
+00:07:50,400 --> 00:07:55,120
+somewhere without functioning water
+
+196
+00:07:52,240 --> 00:07:58,960
+systems. Kidney disease. Chronic kidney
+
+197
+00:07:55,120 --> 00:08:01,280
+disease kills 1.3 million people yearly.
+
+198
+00:07:58,960 --> 00:08:03,360
+Your kidneys are failing slowly and you
+
+199
+00:08:01,280 --> 00:08:05,199
+probably don't know it. Kidneys filter
+
+200
+00:08:03,360 --> 00:08:07,919
+waste from blood and regulate fluid
+
+201
+00:08:05,199 --> 00:08:10,479
+balance. When they fail, toxins
+
+202
+00:08:07,919 --> 00:08:13,280
+accumulate. Eventually, without dialysis
+
+203
+00:08:10,479 --> 00:08:16,000
+or transplant, the body poisons itself.
+
+204
+00:08:13,280 --> 00:08:18,479
+Most kidney disease develops silently.
+
+205
+00:08:16,000 --> 00:08:21,039
+There's no pain as function declines.
+
+206
+00:08:18,479 --> 00:08:24,080
+People lose 70% of kidney function
+
+207
+00:08:21,039 --> 00:08:26,560
+before symptoms appear. By then, damage
+
+208
+00:08:24,080 --> 00:08:28,960
+is irreversible. Regular blood tests
+
+209
+00:08:26,560 --> 00:08:31,199
+catch problems early. Most people don't
+
+210
+00:08:28,960 --> 00:08:33,200
+get them. Diabetes and high blood
+
+211
+00:08:31,199 --> 00:08:35,760
+pressure cause the majority of kidney
+
+212
+00:08:33,200 --> 00:08:38,719
+disease. Control these conditions and
+
+213
+00:08:35,760 --> 00:08:41,279
+kidney disease risk drops dramatically.
+
+214
+00:08:38,719 --> 00:08:43,919
+Also avoid overusing painkillers like
+
+215
+00:08:41,279 --> 00:08:45,920
+ibuprofen. They damage kidneys with
+
+216
+00:08:43,919 --> 00:08:49,600
+chronic use. Once kidneys fail
+
+217
+00:08:45,920 --> 00:08:51,760
+completely, options narrow. Dialysis or
+
+218
+00:08:49,600 --> 00:08:54,320
+transplant. Prevention means avoiding
+
+219
+00:08:51,760 --> 00:08:57,680
+this fate entirely. Tuberculosis.
+
+220
+00:08:54,320 --> 00:09:00,320
+Tuberculosis kills 1.3 million people
+
+221
+00:08:57,680 --> 00:09:03,200
+each year, an ancient disease humanity
+
+222
+00:09:00,320 --> 00:09:05,279
+still hasn't defeated. TB is a bacterial
+
+223
+00:09:03,200 --> 00:09:07,279
+infection attacking the lungs. It
+
+224
+00:09:05,279 --> 00:09:09,680
+spreads through air when infected people
+
+225
+00:09:07,279 --> 00:09:12,000
+cough. The bacteria can remain dormant
+
+226
+00:09:09,680 --> 00:09:14,640
+for years before activating. When
+
+227
+00:09:12,000 --> 00:09:16,880
+active, it causes coughing, weight loss,
+
+228
+00:09:14,640 --> 00:09:19,760
+night sweats, and eventual death without
+
+229
+00:09:16,880 --> 00:09:22,240
+treatment. Treatment exists and works. A
+
+230
+00:09:19,760 --> 00:09:24,720
+six-month antibiotic course cures most
+
+231
+00:09:22,240 --> 00:09:27,200
+cases. The problem is access and
+
+232
+00:09:24,720 --> 00:09:29,519
+completion. Many infections occur where
+
+233
+00:09:27,200 --> 00:09:31,920
+health care is limited. Patients start
+
+234
+00:09:29,519 --> 00:09:34,000
+treatment but don't finish. breeding
+
+235
+00:09:31,920 --> 00:09:36,160
+drugresistant strains. Prevention
+
+236
+00:09:34,000 --> 00:09:38,399
+involves identifying and treating active
+
+237
+00:09:36,160 --> 00:09:40,720
+cases before they spread. Better
+
+238
+00:09:38,399 --> 00:09:44,000
+ventilation reduces transmission.
+
+239
+00:09:40,720 --> 00:09:46,480
+Nutrition strengthens immune systems. TB
+
+240
+00:09:44,000 --> 00:09:49,040
+thrives in poverty. Crowded housing,
+
+241
+00:09:46,480 --> 00:09:51,360
+malnutrition, limited healthcare. The
+
+242
+00:09:49,040 --> 00:09:53,920
+deaths continue because resources don't
+
+243
+00:09:51,360 --> 00:09:56,480
+reach everyone. Liver disease. Liver
+
+244
+00:09:53,920 --> 00:09:59,440
+disease kills 1.3 million people
+
+245
+00:09:56,480 --> 00:10:01,839
+annually. The liver processes toxins,
+
+246
+00:09:59,440 --> 00:10:04,240
+produces proteins, and performs hundreds
+
+247
+00:10:01,839 --> 00:10:06,240
+of vital functions. It's remarkably
+
+248
+00:10:04,240 --> 00:10:08,880
+resilient, able to regenerate from
+
+249
+00:10:06,240 --> 00:10:12,080
+damage, but sustained assault eventually
+
+250
+00:10:08,880 --> 00:10:15,360
+overwhelms it. Cerosis is irreversible
+
+251
+00:10:12,080 --> 00:10:18,160
+scarring. Scarred liver can't function.
+
+252
+00:10:15,360 --> 00:10:20,480
+Failure follows. Alcohol is the most
+
+253
+00:10:18,160 --> 00:10:22,800
+common cause in developed countries. The
+
+254
+00:10:20,480 --> 00:10:25,360
+liver processes alcohol into toxic
+
+255
+00:10:22,800 --> 00:10:27,839
+byproducts. Heavy chronic drinking
+
+256
+00:10:25,360 --> 00:10:30,399
+doesn't allow recovery time. Damage
+
+257
+00:10:27,839 --> 00:10:33,600
+accumulates until cerosis develops.
+
+258
+00:10:30,399 --> 00:10:36,320
+Hepatitis B and C viruses cause most
+
+259
+00:10:33,600 --> 00:10:39,760
+liver disease globally. Vaccines prevent
+
+260
+00:10:36,320 --> 00:10:42,320
+hepatitis B. Hepatitis C now has a cure,
+
+261
+00:10:39,760 --> 00:10:44,880
+though access remains limited. Fatty
+
+262
+00:10:42,320 --> 00:10:48,079
+liver disease is rising rapidly driven
+
+263
+00:10:44,880 --> 00:10:50,880
+by obesity. Even without alcohol, excess
+
+264
+00:10:48,079 --> 00:10:53,120
+fat causes inflammation and scarring.
+
+265
+00:10:50,880 --> 00:10:55,519
+Prevention means limiting alcohol.
+
+266
+00:10:53,120 --> 00:10:57,680
+vaccinating against hepatitis and
+
+267
+00:10:55,519 --> 00:11:00,079
+maintaining healthy weight. The liver
+
+268
+00:10:57,680 --> 00:11:02,800
+will forgive a lot if you stop causing
+
+269
+00:11:00,079 --> 00:11:05,600
+more damage. Road accidents. Road
+
+270
+00:11:02,800 --> 00:11:08,000
+accidents kill 1.2 million people every
+
+271
+00:11:05,600 --> 00:11:09,760
+year. Most are young. Most were
+
+272
+00:11:08,000 --> 00:11:12,560
+preventable and the numbers keep
+
+273
+00:11:09,760 --> 00:11:15,839
+growing. Traffic deaths follow patterns.
+
+274
+00:11:12,560 --> 00:11:18,640
+Speed kills. Alcohol impairs. Seat belts
+
+275
+00:11:15,839 --> 00:11:21,440
+save. Helmets protect. Distracted
+
+276
+00:11:18,640 --> 00:11:23,760
+driving destroys reaction time. Every
+
+277
+00:11:21,440 --> 00:11:26,320
+accident investigation reveals the same
+
+278
+00:11:23,760 --> 00:11:29,760
+factors. We know what kills people on
+
+279
+00:11:26,320 --> 00:11:31,920
+roads. We just keep doing it. Individual
+
+280
+00:11:29,760 --> 00:11:34,959
+prevention is straightforward. Wear seat
+
+281
+00:11:31,920 --> 00:11:37,360
+belts. Don't drive drunk. Don't speed.
+
+282
+00:11:34,959 --> 00:11:39,839
+Put down the phone. Wear helmets on
+
+283
+00:11:37,360 --> 00:11:42,399
+motorcycles and bicycles. Systemic
+
+284
+00:11:39,839 --> 00:11:44,560
+prevention involves road design, vehicle
+
+285
+00:11:42,399 --> 00:11:46,160
+safety standards, and enforcement.
+
+286
+00:11:44,560 --> 00:11:48,399
+Countries implementing these measures
+
+287
+00:11:46,160 --> 00:11:50,320
+see deaths drop significantly. The
+
+288
+00:11:48,399 --> 00:11:52,959
+frustrating truth is that road deaths
+
+289
+00:11:50,320 --> 00:11:55,760
+are completely solvable. The solutions
+
+290
+00:11:52,959 --> 00:11:58,240
+exist. Implementation is the problem.
+
+291
+00:11:55,760 --> 00:12:00,320
+Meanwhile, 1.2 million people die
+
+292
+00:11:58,240 --> 00:12:05,040
+annually in incidents we know how to
+
+293
+00:12:00,320 --> 00:12:08,480
+prevent. HIV/ AIDS. HIV/ AIDS kills
+
+294
+00:12:05,040 --> 00:12:10,959
+around 650,000 people yearly, down from
+
+295
+00:12:08,480 --> 00:12:13,519
+nearly 2 million at its peak, but still
+
+296
+00:12:10,959 --> 00:12:15,360
+devastating. HIV attacks the immune
+
+297
+00:12:13,519 --> 00:12:17,519
+system, specifically the cell's
+
+298
+00:12:15,360 --> 00:12:19,600
+coordinating immune response. Without
+
+299
+00:12:17,519 --> 00:12:22,079
+treatment, the immune system weakens
+
+300
+00:12:19,600 --> 00:12:24,639
+until it can't fight infections. This
+
+301
+00:12:22,079 --> 00:12:27,440
+stage is AIDS. Death follows from
+
+302
+00:12:24,639 --> 00:12:29,920
+opportunistic infections or cancers.
+
+303
+00:12:27,440 --> 00:12:32,240
+Treatment transformed HIV from death
+
+304
+00:12:29,920 --> 00:12:34,399
+sentence to manageable condition.
+
+305
+00:12:32,240 --> 00:12:37,040
+Anti-retroviral drugs suppress the
+
+306
+00:12:34,399 --> 00:12:39,680
+virus, allowing normal lifespans. They
+
+307
+00:12:37,040 --> 00:12:41,839
+also reduce transmission to near zero.
+
+308
+00:12:39,680 --> 00:12:44,079
+Prevention works at multiple levels.
+
+309
+00:12:41,839 --> 00:12:46,079
+Condoms prevent sexual transmission.
+
+310
+00:12:44,079 --> 00:12:48,560
+Clean needles prevent transmission among
+
+311
+00:12:46,079 --> 00:12:50,160
+drug users. Preexposure prophylaxis
+
+312
+00:12:48,560 --> 00:12:52,320
+prevents infection in high-risisk
+
+313
+00:12:50,160 --> 00:12:54,800
+individuals. Testing identifies
+
+314
+00:12:52,320 --> 00:12:56,639
+infections early. The remaining deaths
+
+315
+00:12:54,800 --> 00:12:59,040
+concentrate where treatment access is
+
+316
+00:12:56,639 --> 00:13:02,560
+limited. The medical problem is solved.
+
+317
+00:12:59,040 --> 00:13:05,200
+The access problem persists. Suicide.
+
+318
+00:13:02,560 --> 00:13:07,760
+Suicide takes approximately 700,000
+
+319
+00:13:05,200 --> 00:13:10,800
+lives every year. For every death, many
+
+320
+00:13:07,760 --> 00:13:13,760
+more attempt. Suicide results from pain
+
+321
+00:13:10,800 --> 00:13:16,160
+exceeding coping resources. depression,
+
+322
+00:13:13,760 --> 00:13:18,399
+trauma, substance abuse, chronic
+
+323
+00:13:16,160 --> 00:13:21,680
+illness, financial ruin. When suffering
+
+324
+00:13:18,399 --> 00:13:23,680
+feels permanent and solutions invisible,
+
+325
+00:13:21,680 --> 00:13:26,079
+some people see death as the only
+
+326
+00:13:23,680 --> 00:13:28,399
+escape. They're wrong. But in that
+
+327
+00:13:26,079 --> 00:13:31,720
+moment, they can't see alternatives.
+
+328
+00:13:28,399 --> 00:13:31,720
+Most suic,
+
+329
+00:13:32,959 --> 00:13:37,760
+giving away possessions, withdrawing
+
+330
+00:13:35,120 --> 00:13:40,639
+from activities. Recognizing these signs
+
+331
+00:13:37,760 --> 00:13:42,399
+and intervening saves lives. Prevention
+
+332
+00:13:40,639 --> 00:13:45,279
+starts with treating underlying
+
+333
+00:13:42,399 --> 00:13:47,839
+conditions. Depression is treatable.
+
+334
+00:13:45,279 --> 00:13:50,720
+Access to mental health care matters.
+
+335
+00:13:47,839 --> 00:13:52,959
+Stigma that prevents helpseeking kills.
+
+336
+00:13:50,720 --> 00:13:55,600
+Reducing access to lethal methods during
+
+337
+00:13:52,959 --> 00:13:58,240
+crisis creates time for the impulse to
+
+338
+00:13:55,600 --> 00:14:00,959
+pass. The tragedy is that most survivors
+
+339
+00:13:58,240 --> 00:14:03,120
+of attempts report immediate regret. The
+
+340
+00:14:00,959 --> 00:14:05,440
+permanence of the solution vastly
+
+341
+00:14:03,120 --> 00:14:08,560
+exceeds the permanence of the problem.
+
+342
+00:14:05,440 --> 00:14:11,279
+Malaria. Malaria kills around 600,000
+
+343
+00:14:08,560 --> 00:14:13,600
+people annually. Almost all are children
+
+344
+00:14:11,279 --> 00:14:15,600
+in Africa. Malaria is caused by
+
+345
+00:14:13,600 --> 00:14:18,240
+parasites transmitted through mosquito
+
+346
+00:14:15,600 --> 00:14:20,800
+bites. The parasites multiply in the
+
+347
+00:14:18,240 --> 00:14:23,199
+liver, then attack red blood cells.
+
+348
+00:14:20,800 --> 00:14:26,079
+Fever and illness develop. In severe
+
+349
+00:14:23,199 --> 00:14:28,079
+cases, death follows. Children under
+
+350
+00:14:26,079 --> 00:14:30,880
+five lack the immunity that repeated
+
+351
+00:14:28,079 --> 00:14:33,920
+exposure builds. Prevention centers on
+
+352
+00:14:30,880 --> 00:14:36,000
+mosquitoes. Insecticide treated bed nets
+
+353
+00:14:33,920 --> 00:14:38,320
+create barriers during sleeping hours.
+
+354
+00:14:36,000 --> 00:14:40,160
+Indoor spraying kills mosquitoes.
+
+355
+00:14:38,320 --> 00:14:42,639
+Draining standing water eliminates
+
+356
+00:14:40,160 --> 00:14:44,800
+breeding sites. These simple measures
+
+357
+00:14:42,639 --> 00:14:47,040
+dramatically reduce transmission.
+
+358
+00:14:44,800 --> 00:14:49,360
+Treatment works if received quickly.
+
+359
+00:14:47,040 --> 00:14:51,680
+Antimalarial drugs clear infections
+
+360
+00:14:49,360 --> 00:14:53,839
+within days. But children in remote
+
+361
+00:14:51,680 --> 00:14:56,480
+villages can't access treatment fast
+
+362
+00:14:53,839 --> 00:14:58,720
+enough. A vaccine now exists and is
+
+363
+00:14:56,480 --> 00:15:00,720
+rolling out. Combined with prevention
+
+364
+00:14:58,720 --> 00:15:03,120
+methods, it could save hundreds of
+
+365
+00:15:00,720 --> 00:15:04,880
+thousands of lives. Malaria is another
+
+366
+00:15:03,120 --> 00:15:06,800
+disease we know how to prevent. The
+
+367
+00:15:04,880 --> 00:15:08,800
+deaths continue because solutions
+
+368
+00:15:06,800 --> 00:15:10,880
+require resources reaching the poorest
+
+369
+00:15:08,800 --> 00:15:15,160
+regions. A child's survival depends
+
+370
+00:15:10,880 --> 00:15:15,160
+largely on where they were born.
+
