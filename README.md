@@ -70,7 +70,8 @@ It is not necessary that you use the same. Youu can use better models. I used th
 
 ### Example Screen Shots
 ## ChromaDB
-<img width="1860" height="1540" alt="image" src="https://github.com/user-attachments/assets/62a5624c-246e-4827-aadf-2a5a2175f2cc" />
+<img width="1516" height="1540" alt="image" src="https://github.com/user-attachments/assets/15400644-16aa-458c-8368-74263b9edba8" />
+
 
 ## QdrantDB
 <img width="1348" height="731" alt="image" src="https://github.com/user-attachments/assets/7e4817d3-be66-4888-af63-543c6c160535" />
