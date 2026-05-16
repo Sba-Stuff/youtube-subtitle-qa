@@ -74,10 +74,10 @@ It is not necessary that you use the same. Youu can use better models. I used th
 
 
 ## QdrantDB
-<img width="1348" height="731" alt="image" src="https://github.com/user-attachments/assets/7e4817d3-be66-4888-af63-543c6c160535" />
+<img width="1516" height="1911" alt="image" src="https://github.com/user-attachments/assets/d895fc88-f8e3-4401-94cb-76a14de40577" />
 
 ## QdrantGUI (Based on Tkinter)
-<img width="1366" height="733" alt="image" src="https://github.com/user-attachments/assets/b940c1df-2c28-43a7-ba1e-2239caccf77d" />
+<img width="1366" height="736" alt="image" src="https://github.com/user-attachments/assets/a302c476-7746-4c94-a122-3319be202021" />
 
 
 ### LICENSE:
